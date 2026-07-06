@@ -1,0 +1,223 @@
+<svg viewBox="0 0 1000 1180" xmlns="http://www.w3.org/2000/svg" role="img" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+<title>Gear Wars archetype silhouette sheet</title>
+<desc>Silhouette sheet for the five Gear Wars archetypes — Flywheel, Shredder, Wobbler, Anchor, Skirmisher. Each shows a large silhouette in Steel Slate and Graphite with Molten Orange accents, a 48px thumbnail proving small-size readability, and a one-line design read. Background Furnace Black surface, captions in Panel Mist and muted grey. Silhouettes are distinguishable by outline alone.</desc>
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34505F"/><stop offset="1" stop-color="#5E6870"/></linearGradient>
+</defs>
+
+<rect x="0" y="0" width="1000" height="1180" rx="14" fill="#1B1E21"/>
+<rect x="0" y="0" width="1000" height="1180" rx="14" fill="none" stroke="#2E3439" stroke-width="2"/>
+
+<!-- Header -->
+<rect x="40" y="34" width="7" height="34" fill="#E56A2B"/>
+<text x="60" y="52" fill="#EEF2F4" font-size="24" font-weight="800" letter-spacing="3">GEAR WARS</text>
+<text x="60" y="70" fill="#9AA4AC" font-size="12.5" letter-spacing="2.5">ARCHETYPE SILHOUETTES — READABLE BY OUTLINE ALONE</text>
+<text x="960" y="60" fill="#5E6870" font-size="11" text-anchor="end">5 gears · large + 48px thumb</text>
+<line x1="40" y1="92" x2="960" y2="92" stroke="#2E3439"/>
+
+<!-- Column guides for the 5 rows: y baselines -->
+<!-- Each row: silhouette centered near x=190, thumb frame at x~360, text block at x~470 -->
+
+<!-- ================= ROW 1: FLYWHEEL ================= -->
+<g>
+  <text x="40" y="130" fill="#EEF2F4" font-size="17" font-weight="800" letter-spacing="2">01 · FLYWHEEL</text>
+  <text x="40" y="150" fill="#9AA4AC" font-size="11.5">Massive, round, heavy solid rim.</text>
+
+  <!-- Large silhouette: heavy solid ring with thick spokes, stored momentum -->
+  <g transform="translate(190,230)">
+    <circle cx="0" cy="0" r="92" fill="url(#body)"/>
+    <circle cx="0" cy="0" r="92" fill="none" stroke="#17191C" stroke-width="10"/>
+    <circle cx="0" cy="0" r="52" fill="#1B1E21"/>
+    <!-- thick spokes -->
+    <g fill="#34505F">
+      <rect x="-9" y="-70" width="18" height="140" rx="4"/>
+      <rect x="-70" y="-9" width="140" height="18" rx="4" transform="rotate(45)"/>
+      <rect x="-70" y="-9" width="140" height="18" rx="4" transform="rotate(-45)"/>
+    </g>
+    <circle cx="0" cy="0" r="20" fill="#5E6870"/>
+    <circle cx="0" cy="0" r="8" fill="#17191C"/>
+    <!-- molten momentum accent on rim -->
+    <path d="M 0 -92 A 92 92 0 0 1 65 -65" fill="none" stroke="#E56A2B" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- 48px thumbnail -->
+  <g transform="translate(360,206)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#22262A" stroke="#2E3439"/>
+    <g transform="translate(24,24)">
+      <circle cx="0" cy="0" r="19" fill="#34505F" stroke="#17191C" stroke-width="3"/>
+      <circle cx="0" cy="0" r="9" fill="#1B1E21"/>
+      <path d="M 0 -19 A 19 19 0 0 1 13.4 -13.4" fill="none" stroke="#E56A2B" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="384" y="270" fill="#9AA4AC" font-size="9.5" text-anchor="middle">48px</text>
+
+  <text x="470" y="212" fill="#EEF2F4" font-size="12.5" font-weight="700">DESIGN READ</text>
+  <text x="470" y="234" fill="#CCD2D6" font-size="12">Perfect fat circle with a heavy unbroken rim — the only</text>
+  <text x="470" y="252" fill="#CCD2D6" font-size="12">gear that reads as pure mass. Momentum arc says "wound up."</text>
+  <text x="470" y="272" fill="#5E6870" font-size="10.5">Silhouette cue: round, solid, symmetric — a wheel, not a weapon.</text>
+</g>
+<line x1="40" y1="322" x2="960" y2="322" stroke="#23282C"/>
+
+<!-- ================= ROW 2: SHREDDER ================= -->
+<g>
+  <text x="40" y="360" fill="#EEF2F4" font-size="17" font-weight="800" letter-spacing="2">02 · SHREDDER</text>
+  <text x="40" y="380" fill="#9AA4AC" font-size="11.5">Aggressive serrated sawtooth edge.</text>
+
+  <!-- Large silhouette: circular saw / gear teeth -->
+  <g transform="translate(190,460)">
+    <!-- sawtooth ring built from a star-ish polygon -->
+    <path fill="url(#body)" stroke="#17191C" stroke-width="4" d="
+      M 0 -95 L 16 -68 L 44 -78 L 40 -48 L 68 -44 L 55 -18 L 88 -8 L 62 8 L 88 40 L 55 40 L 62 68 L 34 60 L 30 90 L 8 66 L -16 92 L -22 62 L -50 72 L -46 42 L -76 42 L -58 16 L -88 4 L -60 -12 L -82 -40 L -50 -36 L -54 -66 L -26 -56 L -22 -88 L 0 -62 Z"/>
+    <circle cx="0" cy="0" r="34" fill="#1B1E21"/>
+    <circle cx="0" cy="0" r="20" fill="#5E6870"/>
+    <circle cx="0" cy="0" r="7" fill="#17191C"/>
+    <!-- molten hot tips accent -->
+    <circle cx="0" cy="-95" r="5" fill="#E56A2B"/>
+    <circle cx="88" cy="-8" r="5" fill="#E56A2B"/>
+    <circle cx="-88" cy="4" r="5" fill="#E56A2B"/>
+    <circle cx="8" cy="66" r="5" fill="#E56A2B"/>
+  </g>
+
+  <!-- 48px thumbnail -->
+  <g transform="translate(360,436)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#22262A" stroke="#2E3439"/>
+    <g transform="translate(24,24) scale(0.2)">
+      <path fill="#34505F" stroke="#17191C" stroke-width="10" d="
+        M 0 -95 L 16 -68 L 44 -78 L 40 -48 L 68 -44 L 55 -18 L 88 -8 L 62 8 L 88 40 L 55 40 L 62 68 L 34 60 L 30 90 L 8 66 L -16 92 L -22 62 L -50 72 L -46 42 L -76 42 L -58 16 L -88 4 L -60 -12 L -82 -40 L -50 -36 L -54 -66 L -26 -56 L -22 -88 L 0 -62 Z"/>
+      <circle cx="0" cy="0" r="30" fill="#1B1E21"/>
+      <circle cx="0" cy="-95" r="14" fill="#E56A2B"/>
+    </g>
+  </g>
+  <text x="384" y="500" fill="#9AA4AC" font-size="9.5" text-anchor="middle">48px</text>
+
+  <text x="470" y="442" fill="#EEF2F4" font-size="12.5" font-weight="700">DESIGN READ</text>
+  <text x="470" y="464" fill="#CCD2D6" font-size="12">A jagged sun of teeth — the outline is all points and</text>
+  <text x="470" y="482" fill="#CCD2D6" font-size="12">notches. Hot tips flag the contact edges that do the work.</text>
+  <text x="470" y="502" fill="#5E6870" font-size="10.5">Silhouette cue: spiky perimeter, never smooth — "this bites."</text>
+</g>
+<line x1="40" y1="552" x2="960" y2="552" stroke="#23282C"/>
+
+<!-- ================= ROW 3: WOBBLER ================= -->
+<g>
+  <text x="40" y="590" fill="#EEF2F4" font-size="17" font-weight="800" letter-spacing="2">03 · WOBBLER</text>
+  <text x="40" y="610" fill="#9AA4AC" font-size="11.5">Eccentric off-center mass, asymmetric hammer.</text>
+
+  <!-- Large silhouette: light frame with a huge lopsided head -->
+  <g transform="translate(190,690)">
+    <!-- center hub -->
+    <circle cx="0" cy="0" r="18" fill="#5E6870"/>
+    <circle cx="0" cy="0" r="6" fill="#17191C"/>
+    <!-- long arm to offset mass -->
+    <rect x="-12" y="-14" width="86" height="28" rx="8" fill="#34505F" transform="rotate(-28)"/>
+    <!-- big eccentric hammer head, up-right -->
+    <g transform="translate(58,-40)">
+      <path d="M -30 -34 L 34 -30 L 42 30 L -26 40 Z" fill="url(#body)" stroke="#17191C" stroke-width="4"/>
+      <!-- molten leading face -->
+      <path d="M 34 -30 L 42 30" fill="none" stroke="#E56A2B" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <!-- small counter stub, down-left (clearly lighter) -->
+    <rect x="-46" y="10" width="34" height="18" rx="6" fill="#34505F" transform="rotate(-28)"/>
+    <circle cx="-46" cy="30" r="12" fill="#5E6870"/>
+    <!-- offset-mass indicator: dashed orbit + center dot vs mass dot -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#5E6870" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <circle cx="58" cy="-40" r="4" fill="#E56A2B"/>
+  </g>
+
+  <!-- 48px thumbnail -->
+  <g transform="translate(360,666)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#22262A" stroke="#2E3439"/>
+    <g transform="translate(24,26)">
+      <circle cx="0" cy="0" r="6" fill="#5E6870"/>
+      <rect x="-4" y="-5" width="26" height="10" rx="3" fill="#34505F" transform="rotate(-28)"/>
+      <g transform="translate(17,-11)"><path d="M -9 -10 L 10 -9 L 12 9 L -8 12 Z" fill="#34505F" stroke="#17191C" stroke-width="2"/><path d="M 10 -9 L 12 9" stroke="#E56A2B" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+    </g>
+  </g>
+  <text x="384" y="730" fill="#9AA4AC" font-size="9.5" text-anchor="middle">48px</text>
+
+  <text x="470" y="672" fill="#EEF2F4" font-size="12.5" font-weight="700">DESIGN READ</text>
+  <text x="470" y="694" fill="#CCD2D6" font-size="12">Deliberately lopsided: one huge head slung far off the hub</text>
+  <text x="470" y="712" fill="#CCD2D6" font-size="12">against a tiny counter-stub. The mass is visibly not centered.</text>
+  <text x="470" y="732" fill="#5E6870" font-size="10.5">Silhouette cue: asymmetric, top-heavy on one side — "it lurches."</text>
+</g>
+<line x1="40" y1="782" x2="960" y2="782" stroke="#23282C"/>
+
+<!-- ================= ROW 4: ANCHOR ================= -->
+<g>
+  <text x="40" y="820" fill="#EEF2F4" font-size="17" font-weight="800" letter-spacing="2">04 · ANCHOR</text>
+  <text x="40" y="840" fill="#9AA4AC" font-size="11.5">Broad, low, wide stable defensive base.</text>
+
+  <!-- Large silhouette: wide low trapezoid dome, planted -->
+  <g transform="translate(190,930)">
+    <!-- wide flat base -->
+    <path d="M -110 46 L 110 46 L 88 -6 L -88 -6 Z" fill="url(#body)" stroke="#17191C" stroke-width="4"/>
+    <!-- low central dome -->
+    <path d="M -60 -6 A 60 44 0 0 1 60 -6 Z" fill="#34505F" stroke="#17191C" stroke-width="4"/>
+    <!-- ground feet / outriggers -->
+    <rect x="-118" y="42" width="30" height="18" rx="4" fill="#5E6870"/>
+    <rect x="88" y="42" width="30" height="18" rx="4" fill="#5E6870"/>
+    <!-- hub -->
+    <circle cx="0" cy="8" r="16" fill="#5E6870"/>
+    <circle cx="0" cy="8" r="6" fill="#17191C"/>
+    <!-- molten reinforced lip accent along wide base -->
+    <path d="M -110 46 L 110 46" fill="none" stroke="#E56A2B" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- 48px thumbnail -->
+  <g transform="translate(360,896)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#22262A" stroke="#2E3439"/>
+    <g transform="translate(24,30)">
+      <path d="M -20 8 L 20 8 L 15 -6 L -15 -6 Z" fill="#34505F" stroke="#17191C" stroke-width="2"/>
+      <path d="M -11 -6 A 11 8 0 0 1 11 -6 Z" fill="#34505F" stroke="#17191C" stroke-width="2"/>
+      <path d="M -20 8 L 20 8" stroke="#E56A2B" stroke-width="3" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <text x="384" y="960" fill="#9AA4AC" font-size="9.5" text-anchor="middle">48px</text>
+
+  <text x="470" y="902" fill="#EEF2F4" font-size="12.5" font-weight="700">DESIGN READ</text>
+  <text x="470" y="924" fill="#CCD2D6" font-size="12">Wide trapezoid planted on outrigger feet — low center of</text>
+  <text x="470" y="942" fill="#CCD2D6" font-size="12">gravity, more ground than height. Reinforced base lip glows.</text>
+  <text x="470" y="962" fill="#5E6870" font-size="10.5">Silhouette cue: wider than tall, flat-bottomed — "it won't move."</text>
+</g>
+<line x1="40" y1="1012" x2="960" y2="1012" stroke="#23282C"/>
+
+<!-- ================= ROW 5: SKIRMISHER ================= -->
+<g>
+  <text x="40" y="1050" fill="#EEF2F4" font-size="17" font-weight="800" letter-spacing="2">05 · SKIRMISHER</text>
+  <text x="40" y="1070" fill="#9AA4AC" font-size="11.5">Light, minimal, open frame; fast and small.</text>
+
+  <!-- Large silhouette: small open triangular frame, sparse -->
+  <g transform="translate(190,1120)">
+    <!-- open frame: thin triangle struts, lots of negative space -->
+    <path d="M 0 -56 L 60 44 L -60 44 Z" fill="none" stroke="url(#body)" stroke-width="12" stroke-linejoin="round"/>
+    <!-- small hub, off-center forward -->
+    <circle cx="0" cy="8" r="13" fill="#5E6870"/>
+    <circle cx="0" cy="8" r="5" fill="#17191C"/>
+    <!-- thin spoke struts to corners -->
+    <line x1="0" y1="8" x2="0" y2="-50" stroke="#34505F" stroke-width="5"/>
+    <line x1="0" y1="8" x2="54" y2="40" stroke="#34505F" stroke-width="5"/>
+    <line x1="0" y1="8" x2="-54" y2="40" stroke="#34505F" stroke-width="5"/>
+    <!-- molten pointed nose / lead spike -->
+    <path d="M 0 -56 L 8 -74 L -8 -74 Z" fill="#E56A2B"/>
+    <!-- small darts at feet -->
+    <circle cx="60" cy="44" r="6" fill="#34505F"/>
+    <circle cx="-60" cy="44" r="6" fill="#34505F"/>
+  </g>
+
+  <!-- 48px thumbnail -->
+  <g transform="translate(360,1076)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#22262A" stroke="#2E3439"/>
+    <g transform="translate(24,26)">
+      <path d="M 0 -15 L 16 12 L -16 12 Z" fill="none" stroke="#34505F" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="0" cy="2" r="4" fill="#5E6870"/>
+      <path d="M 0 -15 L 3 -22 L -3 -22 Z" fill="#E56A2B"/>
+    </g>
+  </g>
+  <text x="384" y="1140" fill="#9AA4AC" font-size="9.5" text-anchor="middle">48px</text>
+
+  <text x="470" y="1082" fill="#EEF2F4" font-size="12.5" font-weight="700">DESIGN READ</text>
+  <text x="470" y="1104" fill="#CCD2D6" font-size="12">Smallest footprint — a hollow triangle of thin struts with a</text>
+  <text x="470" y="1122" fill="#CCD2D6" font-size="12">pointed lead spike. Mostly negative space, almost no armor.</text>
+  <text x="470" y="1142" fill="#5E6870" font-size="10.5">Silhouette cue: small, open, angular nose — "it darts."</text>
+</g>
+
+</svg>
